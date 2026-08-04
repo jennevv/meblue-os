@@ -28,6 +28,7 @@ PACKAGES=(
   nvim
   # hyprland related
   hyprland
+  hyprland-guiutils
   xdg-desktop-portal-hyprland
   hyprpolkitagent # system-wide privileges
   qt5-qtwayland
